@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <title>Restaurar contraseña</title>
+  <link rel="stylesheet" href="Cs_Restaurar.css">
+</head>
+<body>
+  <div class="screen">
+
+    <img src="Assets/Logo_Naranja.png" alt="Guaudar" class="logo">
+
+    <div class="email-icon" aria-hidden="true"></div>
+
+    <h1 class="title">Revisa tu correo</h1>
+    <p class="subtitle">Enviamos un codigo de verificacion a<br><span>Tu correo electronico</span></p>
+
+    <p class="hint-text">Ingresa el codigo de 6 digitos que enviamos a tu correo. Expira en 10 minutos.</p>
+
+    <p class="code-label">Codigo de verificacion</p>
+
+    <div class="code-inputs">
+      <input type="text" maxlength="1" inputmode="numeric" pattern="[0-9]" aria-label="Digito 1">
+      <input type="text" maxlength="1" inputmode="numeric" pattern="[0-9]" aria-label="Digito 2">
+      <input type="text" maxlength="1" inputmode="numeric" pattern="[0-9]" aria-label="Digito 3">
+      <input type="text" maxlength="1" inputmode="numeric" pattern="[0-9]" aria-label="Digito 4">
+      <input type="text" maxlength="1" inputmode="numeric" pattern="[0-9]" aria-label="Digito 5">
+      <input type="text" maxlength="1" inputmode="numeric" pattern="[0-9]" aria-label="Digito 6">
+    </div>
+
+    <button class="btn-primary" id="btnVerificar">Verificar codigo</button>
+    <button class="btn-outline" id="btnReenviar">Reenviar codigo</button>
+
+  </div>
+
+  <script src="Js_Restaurar.js"></script>
+</body>
+</html>

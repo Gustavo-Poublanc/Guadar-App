@@ -1,0 +1,172 @@
+@charset "utf-8";
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #F47B20;
+  display: flex;
+  justify-content: center;
+}
+
+.screen {
+  width: 100%;
+  max-width: 412px;
+  min-height: 100vh;
+  background: #F47B20;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 56px 28px 0;
+  overflow: hidden;
+}
+
+/* Logo */
+.logo {
+  width: 72px;
+  height: auto;
+  margin-bottom: 28px;
+  align-self: center;
+}
+
+/* Headings */
+.title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 6px;
+  align-self: center;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 24px;
+  align-self: center;
+}
+
+/* Form */
+form {
+  width: 100%;
+}
+
+.field-group {
+  margin-bottom: 16px;
+}
+
+.field-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.92);
+  margin-bottom: 7px;
+}
+
+.field-group input {
+  width: 100%;
+  padding: 14px 16px;
+  border: none;
+  border-radius: 12px;
+  font-size: 14px;
+  color: #333;
+  background: #fff;
+  outline: none;
+  transition: box-shadow 0.2s;
+  -webkit-appearance: none;
+}
+
+.field-group input:focus {
+  box-shadow: 0 0 0 2.5px rgba(255, 255, 255, 0.7);
+}
+
+.field-group input::placeholder {
+  color: #c0b8b0;
+}
+
+/* Password */
+.password-wrapper {
+  position: relative;
+}
+
+.password-wrapper input {
+  padding-right: 48px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 24 24' fill='none' stroke='%23aaa' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 22px;
+}
+
+/* Checkbox */
+.checkbox-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin: 12px 0 6px;
+}
+
+.checkbox-row input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  margin-top: 1px;
+  accent-color: #fff;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.checkbox-row label {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.92);
+  cursor: pointer;
+  line-height: 1.5;
+}
+
+.checkbox-row a {
+  color: #fff;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* Primary button */
+.btn-primary {
+  width: 100%;
+  padding: 16px;
+  background: #fff;
+  color: #F47B20;
+  font-size: 15px;
+  font-weight: 700;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-top: 18px;
+  transition: background 0.2s;
+  -webkit-appearance: none;
+}
+
+.btn-primary:active {
+  background: #f0e8e0;
+}
+
+/* Dog image */
+.dog-image {
+  width: 100%;
+  margin-top: 28px;
+  display: block;
+  border-radius: 0;
+}
